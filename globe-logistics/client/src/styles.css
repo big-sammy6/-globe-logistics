@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0a1f44;
+  --color-navy-light: #123066;
+  --color-brand: #f47216;
+  --color-brand-dark: #c2540a;
+}
+
+@layer base {
+  body { @apply bg-slate-50 text-slate-800 antialiased; }
+  h1, h2, h3 { @apply font-bold tracking-tight text-navy; }
+  h1 { @apply text-3xl md:text-4xl; }
+  h2 { @apply text-2xl; }
+  h3 { @apply text-lg; }
+  a { @apply underline-offset-2; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-4; }
+  .card { @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-brand-dark px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-800 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-navy { @apply bg-navy hover:bg-navy-light; }
+  .btn-light { @apply border border-slate-300 bg-white text-navy hover:bg-slate-100; }
+  .btn-danger { @apply bg-red-700 hover:bg-red-800; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-brand focus:ring-2 focus:ring-orange-200 focus:outline-none; }
+  .label { @apply mb-1 block text-sm font-medium text-slate-700; }
+  .table { @apply w-full text-left text-sm; }
+  .table th { @apply border-b border-slate-200 px-3 py-2 font-semibold whitespace-nowrap text-slate-600; }
+  .table td { @apply border-b border-slate-100 px-3 py-2 align-top; }
+}

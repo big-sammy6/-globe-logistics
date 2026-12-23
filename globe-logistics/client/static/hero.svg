@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Cargo plane, container ship and delivery truck">
+  <circle cx="330" cy="200" r="175" fill="#123066"/>
+  <g fill="none" stroke="#2a4d8f" stroke-width="2"><ellipse cx="330" cy="200" rx="70" ry="175"/><ellipse cx="330" cy="200" rx="135" ry="175"/><path d="M155 200h350M178 120h304M178 280h304"/></g>
+  <path d="M90 150Q300 10 560 105" fill="none" stroke="#f47216" stroke-width="3" stroke-dasharray="8 10"/>
+  <g transform="translate(400 62) rotate(12)" fill="#fff"><path d="M0 20q0-11 22-11h88q26 1 26 11t-26 11H22Q0 31 0 20z"/><path d="M50 14L28-28h18l42 42zM50 26L28 66h18l42-40zM8 13L0-8h12l18 21z"/><path d="M112 14h12q8 3 9 6h-21z" fill="#123066"/></g>
+  <g transform="translate(330 232)"><path d="M0 40h260l-30 48H26z" fill="#e8eefb"/><path d="M14 70h228l-12 18H26z" fill="#c2410c"/>
+    <g fill="#f47216"><path d="M30 14h44v24H30zM126-12h44v24h-44z"/></g><g fill="#3b82f6"><path d="M78 14h44v24H78zM126 14h44v24h-44z"/></g><g fill="#fff"><path d="M78-12h44v24H78zM196-4h34v42h-34z"/></g></g>
+  <path d="M0 322q40-14 80 0t80 0 80 0 80 0 80 0 80 0 80 0 80 0v98H0z" fill="#0d2a5c"/>
+  <rect y="362" width="640" height="58" fill="#071632"/><path d="M0 392h640" stroke="#fff" stroke-width="4" stroke-dasharray="30 24"/>
+  <g transform="translate(60 282)"><rect width="160" height="80" rx="6" fill="#fff"/><path d="M164 24h44l28 30v26h-72z" fill="#f47216"/><path d="M174 32h30l18 20h-48z" fill="#bfdbfe"/>
+    <text x="80" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="21" fill="#0a1f44">GLOBE</text><text x="80" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#f47216">LOGISTICS</text>
+    <g fill="#111827" stroke="#9ca3af" stroke-width="6"><circle cx="36" cy="84" r="17"/><circle cx="124" cy="84" r="17"/><circle cx="204" cy="84" r="17"/></g></g>
+</svg>

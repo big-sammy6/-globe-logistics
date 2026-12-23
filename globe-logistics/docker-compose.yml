@@ -1,0 +1,12 @@
+# Optional: a local PostgreSQL for development.  docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: globe
+      POSTGRES_PASSWORD: local-dev-only
+      POSTGRES_DB: globe
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: [dbdata:/var/lib/postgresql/data]
+volumes:
+  dbdata:

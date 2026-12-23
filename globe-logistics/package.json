@@ -1,0 +1,29 @@
+{
+  "name": "globe-logistics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Globe Logistics courier and shipping website",
+  "main": "server/index.js",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "migrate": "node server/db/migrate.js",
+    "seed": "node server/db/seed.js",
+    "create-admin": "node server/db/create-admin.js",
+    "test": "node --test --test-concurrency=1 \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "esbuild": "^0.28.2",
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.13.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "ws": "^8.18.0"
+  }
+}
